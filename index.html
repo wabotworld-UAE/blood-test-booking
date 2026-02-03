@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blood Test Booking | Home Collection</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">MyLab</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#tests">Tests</a>
+        <a href="#book">Book Test</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>Blood Test at Home</h1>
+    <p>Trusted diagnostics • Home sample collection • Fast reports</p>
+    <a href="#book" class="btn">Book Now</a>
+</section>
+
+<section id="tests" class="tests">
+    <h2>Popular Tests</h2>
+
+    <div class="test-card">
+        <h3>Complete Blood Count (CBC)</h3>
+        <p>₹399</p>
+    </div>
+
+    <div class="test-card">
+        <h3>Thyroid Profile</h3>
+        <p>₹499</p>
+    </div>
+
+    <div class="test-card">
+        <h3>Diabetes (HbA1c)</h3>
+        <p>₹399</p>
+    </div>
+
+    <div class="test-card">
+        <h3>Full Body Checkup</h3>
+        <p>₹999</p>
+    </div>
+</section>
+
+<section id="book" class="booking">
+    <h2>Book Blood Test</h2>
+
+    <form id="bookingForm">
+        <input type="text" placeholder="Patient Name" required>
+        <input type="tel" placeholder="Mobile Number" required>
+        <input type="text" placeholder="Location / Area" required>
+
+        <select required>
+            <option value="">Select Test</option>
+            <option>CBC</option>
+            <option>Thyroid</option>
+            <option>Diabetes</option>
+            <option>Full Body Checkup</option>
+        </select>
+
+        <input type="date" required>
+        <button type="submit">Book Test</button>
+    </form>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>📞 WhatsApp: 82811 95585</p>
+    <p>📧 Email: support@mylab.com</p>
+</section>
+
+<footer>
+    <p>© 2026 MyLab Diagnostics. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
